@@ -12,17 +12,3 @@ C:\Users\felli\source\repos\WebApi\ConsoleTesting\bin\Debug\netcoreapp2.2\WebApi
 C:\Users\felli\source\repos\WebApi\ConsoleTesting\obj\Debug\netcoreapp2.2\ConsoleTesting.csproj.CopyComplete
 C:\Users\felli\source\repos\WebApi\ConsoleTesting\obj\Debug\netcoreapp2.2\ConsoleTesting.dll
 C:\Users\felli\source\repos\WebApi\ConsoleTesting\obj\Debug\netcoreapp2.2\ConsoleTesting.pdb
-C:\Projetos\WebApi\ConsoleTesting\bin\Debug\netcoreapp2.2\ConsoleTesting.deps.json
-C:\Projetos\WebApi\ConsoleTesting\bin\Debug\netcoreapp2.2\ConsoleTesting.runtimeconfig.json
-C:\Projetos\WebApi\ConsoleTesting\bin\Debug\netcoreapp2.2\ConsoleTesting.runtimeconfig.dev.json
-C:\Projetos\WebApi\ConsoleTesting\bin\Debug\netcoreapp2.2\ConsoleTesting.dll
-C:\Projetos\WebApi\ConsoleTesting\bin\Debug\netcoreapp2.2\ConsoleTesting.pdb
-C:\Projetos\WebApi\ConsoleTesting\bin\Debug\netcoreapp2.2\Model.dll
-C:\Projetos\WebApi\ConsoleTesting\bin\Debug\netcoreapp2.2\Model.pdb
-C:\Projetos\WebApi\ConsoleTesting\obj\Debug\netcoreapp2.2\ConsoleTesting.csprojAssemblyReference.cache
-C:\Projetos\WebApi\ConsoleTesting\obj\Debug\netcoreapp2.2\ConsoleTesting.csproj.CoreCompileInputs.cache
-C:\Projetos\WebApi\ConsoleTesting\obj\Debug\netcoreapp2.2\ConsoleTesting.AssemblyInfoInputs.cache
-C:\Projetos\WebApi\ConsoleTesting\obj\Debug\netcoreapp2.2\ConsoleTesting.AssemblyInfo.cs
-C:\Projetos\WebApi\ConsoleTesting\obj\Debug\netcoreapp2.2\ConsoleTesting.csproj.CopyComplete
-C:\Projetos\WebApi\ConsoleTesting\obj\Debug\netcoreapp2.2\ConsoleTesting.dll
-C:\Projetos\WebApi\ConsoleTesting\obj\Debug\netcoreapp2.2\ConsoleTesting.pdb
