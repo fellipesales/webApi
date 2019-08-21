@@ -5,5 +5,6 @@
   </PropertyGroup>
   <PropertyGroup>
     <ActiveDebugProfile>IIS Express</ActiveDebugProfile>
+    <NameOfLastUsedPublishProfile>apifuncionario - Web Deploy2</NameOfLastUsedPublishProfile>
   </PropertyGroup>
 </Project>

@@ -217,17 +217,14 @@
           "lib/netstandard2.0/Newtonsoft.Json.dll": {}
         }
       },
-      "WebApi/1.0.0": {
+      "Model/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v2.2",
-        "dependencies": {
-          "Newtonsoft.Json": "12.0.2"
-        },
         "compile": {
-          "bin/placeholder/WebApi.dll": {}
+          "bin/placeholder/Model.dll": {}
         },
         "runtime": {
-          "bin/placeholder/WebApi.dll": {}
+          "bin/placeholder/Model.dll": {}
         }
       }
     }
@@ -731,17 +728,17 @@
         "newtonsoft.json.nuspec"
       ]
     },
-    "WebApi/1.0.0": {
+    "Model/1.0.0": {
       "type": "project",
-      "path": "../WebApi/WebApi.csproj",
-      "msbuildProject": "../WebApi/WebApi.csproj"
+      "path": "../Model/Model.csproj",
+      "msbuildProject": "../Model/Model.csproj"
     }
   },
   "projectFileDependencyGroups": {
     ".NETCoreApp,Version=v2.2": [
       "Microsoft.NETCore.App >= 2.2.0",
-      "Newtonsoft.Json >= 12.0.2",
-      "WebApi >= 1.0.0"
+      "Model >= 1.0.0",
+      "Newtonsoft.Json >= 12.0.2"
     ]
   },
   "packageFolders": {
@@ -751,11 +748,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\felli\\source\\repos\\WebApi\\ConsoleTesting\\ConsoleTesting.csproj",
+      "projectUniqueName": "C:\\Projetos\\WebApi\\ConsoleTesting\\ConsoleTesting.csproj",
       "projectName": "ConsoleTesting",
-      "projectPath": "C:\\Users\\felli\\source\\repos\\WebApi\\ConsoleTesting\\ConsoleTesting.csproj",
+      "projectPath": "C:\\Projetos\\WebApi\\ConsoleTesting\\ConsoleTesting.csproj",
       "packagesPath": "C:\\Users\\felli\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\felli\\source\\repos\\WebApi\\ConsoleTesting\\obj\\",
+      "outputPath": "C:\\Projetos\\WebApi\\ConsoleTesting\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
@@ -774,8 +771,8 @@
       "frameworks": {
         "netcoreapp2.2": {
           "projectReferences": {
-            "C:\\Users\\felli\\source\\repos\\WebApi\\WebApi\\WebApi.csproj": {
-              "projectPath": "C:\\Users\\felli\\source\\repos\\WebApi\\WebApi\\WebApi.csproj"
+            "C:\\Projetos\\WebApi\\Model\\Model.csproj": {
+              "projectPath": "C:\\Projetos\\WebApi\\Model\\Model.csproj"
             }
           }
         }

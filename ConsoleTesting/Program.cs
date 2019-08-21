@@ -16,21 +16,22 @@ namespace ConsoleTesting
 
             client = new HttpClient();
 
-            new Thread(async () => { await CalcularSalario(new Funcionario(100, 5)); }).Start();
+            new Thread(async () => { await CalcularSalario(new Funcionario(150, 8)); }).Start();
 
             Console.ReadKey();
         }
 
-        static async Task<Uri> CalcularSalario(Funcionario funcionario)
+        static async Task CalcularSalario(Funcionario funcionario)
         {
             var stringContent = new StringContent(JsonConvert.SerializeObject(funcionario), Encoding.UTF8, "application/json");
 
-            HttpResponseMessage response = await client.PostAsync("https://localhost:44318/api/values", stringContent);
+            HttpResponseMessage response = await client.PostAsync("http://apifuncionario.azurewebsites.net/api/values", stringContent);
 
             response.EnsureSuccessStatusCode();
+            Console.WriteLine(response.Content.ReadAsStringAsync().Result);
 
-            // return URI of the created resource.
-            return response.Headers.Location;
         }
     }
 }
+
+
