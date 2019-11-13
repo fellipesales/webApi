@@ -20,7 +20,6 @@ C:\Projetos\WebApi\ConsoleTesting\bin\Debug\netcoreapp2.2\ConsoleTesting.pdb
 C:\Projetos\WebApi\ConsoleTesting\bin\Debug\netcoreapp2.2\Model.dll
 C:\Projetos\WebApi\ConsoleTesting\bin\Debug\netcoreapp2.2\Model.pdb
 C:\Projetos\WebApi\ConsoleTesting\obj\Debug\netcoreapp2.2\ConsoleTesting.csprojAssemblyReference.cache
-C:\Projetos\WebApi\ConsoleTesting\obj\Debug\netcoreapp2.2\ConsoleTesting.csproj.CoreCompileInputs.cache
 C:\Projetos\WebApi\ConsoleTesting\obj\Debug\netcoreapp2.2\ConsoleTesting.AssemblyInfoInputs.cache
 C:\Projetos\WebApi\ConsoleTesting\obj\Debug\netcoreapp2.2\ConsoleTesting.AssemblyInfo.cs
 C:\Projetos\WebApi\ConsoleTesting\obj\Debug\netcoreapp2.2\ConsoleTesting.csproj.CopyComplete

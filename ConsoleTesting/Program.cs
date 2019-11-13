@@ -13,12 +13,18 @@ namespace ConsoleTesting
 
         static void Main(string[] args)
         {
+            try
+            {
+                client = new HttpClient();
 
-            client = new HttpClient();
+                new Thread(async () => { await CalcularSalario(new Funcionario(150, 8)); }).Start();
 
-            new Thread(async () => { await CalcularSalario(new Funcionario(150, 8)); }).Start();
-
-            Console.ReadKey();
+                Console.ReadKey();
+            }
+            catch (Exception error)
+            {
+                Console.WriteLine(error.Message);
+            }
         }
 
         static async Task CalcularSalario(Funcionario funcionario)
